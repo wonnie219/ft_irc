@@ -26,7 +26,9 @@ TEST_SRCS	= AllTest.cpp \
 			  CommandDispatcherTest.cpp \
 			  ConnectionCommandsTest.cpp \
 			  JoinPartNamesTest.cpp \
-			  MessagingCommandTest.cpp
+			  MessagingCommandTest.cpp \
+			  OperatorCommandTest.cpp \
+			  ModeCommandTest.cpp
 
 PROD_SRCS	= $(PROD_SRCDIR)/IrcCaseMapping.cpp \
 			  $(PROD_SRCDIR)/Message.cpp \
@@ -40,7 +42,10 @@ PROD_SRCS	= $(PROD_SRCDIR)/IrcCaseMapping.cpp \
 			  $(PROD_SRCDIR)/CommandDispatcher.cpp \
 			  $(PROD_SRCDIR)/ConnectionCommands.cpp \
 			  $(PROD_SRCDIR)/ChannelCommands.cpp \
-			  $(PROD_SRCDIR)/MessagingCommands.cpp
+			  $(PROD_SRCDIR)/MessagingCommands.cpp \
+			  $(PROD_SRCDIR)/OperatorCommands.cpp \
+			  $(PROD_SRCDIR)/ModeHandlers.cpp \
+			  $(PROD_SRCDIR)/ModeCommand.cpp
 
 TEST_OBJS	= $(TEST_SRCS:%.cpp=$(OBJDIR)/%.o)
 PROD_OBJS	= $(PROD_SRCS:../src/%.cpp=$(OBJDIR)/src_%.o)
